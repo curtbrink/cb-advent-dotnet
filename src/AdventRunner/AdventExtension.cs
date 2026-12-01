@@ -1,5 +1,6 @@
 using Advent2016;
 using Advent2025;
+using Advent2026;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 
@@ -13,6 +14,7 @@ public static class AdventExtension
 
         serviceCollection.AddAdvent2016();
         serviceCollection.AddAdvent2025();
+        serviceCollection.AddAdvent2026();
         
         serviceCollection.AddAdventLogging(debug);
         

@@ -1,0 +1,23 @@
+using Advent2026.Solutions;
+using AdventBase;
+using Microsoft.Extensions.DependencyInjection;
+
+namespace Advent2026;
+
+public static class Advent2026Extension
+{
+    public static IServiceCollection AddAdvent2026(this IServiceCollection services)
+    {
+        services.AddSingleton<AdventYear, Advent2026>();
+        services.AddTransient<Solution, Solution01>();
+
+        services.Add2026Misc();
+        return services;
+    }
+
+    public static IServiceCollection Add2026Misc(this IServiceCollection services)
+    {
+        // other services if required
+        return services;
+    }
+}

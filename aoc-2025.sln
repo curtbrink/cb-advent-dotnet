@@ -16,6 +16,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Advent2016Tests", "test\Adv
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventTestsBase", "test\AdventTestsBase\AdventTestsBase.csproj", "{6090A77D-6761-4313-AE1A-F0BCF63DAF53}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Advent2026", "src\Advent2026\Advent2026.csproj", "{AABA1BB3-7F4C-4FB9-AF09-C51613EA5A0A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -50,6 +52,10 @@ Global
 		{6090A77D-6761-4313-AE1A-F0BCF63DAF53}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6090A77D-6761-4313-AE1A-F0BCF63DAF53}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6090A77D-6761-4313-AE1A-F0BCF63DAF53}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AABA1BB3-7F4C-4FB9-AF09-C51613EA5A0A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AABA1BB3-7F4C-4FB9-AF09-C51613EA5A0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AABA1BB3-7F4C-4FB9-AF09-C51613EA5A0A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AABA1BB3-7F4C-4FB9-AF09-C51613EA5A0A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{1C48B476-8FF8-4822-9EB7-90AAD2DE8281} = {44687979-7C6B-4C3B-BB5D-50900B72DD95}

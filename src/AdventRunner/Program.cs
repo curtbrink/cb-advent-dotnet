@@ -4,8 +4,8 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 
 // ======= SET THESE
-var year = 2025;
-var id = "12";
+var year = 2026;
+var id = "01";
 var debug = false;
 
 // ======= DON'T CHANGE BELOW THIS LINE
