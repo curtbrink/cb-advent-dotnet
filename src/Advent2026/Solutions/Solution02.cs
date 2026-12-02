@@ -60,6 +60,8 @@ public class Solution02(ILogger<Solution01> logger) : Solution(2026, "02", "2026
         // when starting at 'r', the most optimal will always be to move 6 to the next 'r' as many times as possible,
         // then 5 to the next 'v', 6 to the next 'v' as many times as possible, etc. etc.
         // so (6 * r) + (6 * v - 1) + ...
+        // this still works even if there are no instructions for a certain color, since its term will end up being (-1)
+        // which is equivalent to saying (6 * y - 2) if you're skipping green (my input has no green :3)
         
         foreach (var instruction in input)
         {
