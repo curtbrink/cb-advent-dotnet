@@ -12,6 +12,7 @@ public static class Advent2026Extension
         services.AddTransient<Solution, Solution01>();
         services.AddTransient<Solution, Solution02>();
         services.AddTransient<Solution, Solution03>();
+        services.AddTransient<Solution, Solution04>();
 
         services.Add2026Misc();
         return services;
