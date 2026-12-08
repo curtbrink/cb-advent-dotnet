@@ -59,10 +59,9 @@ public class Solution08(ILogger<Solution08> logger) : Solution(2026, "08", "2026
     private void PartTwo(string seed, int start, int length)
     {
         // part two inverts it - successive retrievals of letters only as required to compute other letters
-        // basically -> "I need my password at substring N1..N2;
-        //               what letters do I compute those from?
-        //               Oh, that comes from P1..P2;
-        //               what letters do I compute those from?"
+        // ... with naive recursion, this massively repeats calculations for the initial buckets up into the thousands
+        // (for my inputs, the password lies in a bucket past 14 million)
+        // so, we pair it with memoization as well.
         
         // first determine "end" bucket
         ulong startOffset = 100_000_000_000_000;
