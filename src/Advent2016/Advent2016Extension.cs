@@ -11,6 +11,7 @@ public static class Advent2016Extension
         services.AddSingleton<AdventYear, Advent2016>();
         services.AddTransient<Solution, Solution01>();
         services.AddTransient<Solution, Solution02>();
+        services.AddTransient<Solution, Solution03>();
         
         return services;
     }
